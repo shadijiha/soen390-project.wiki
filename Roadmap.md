@@ -8,6 +8,13 @@ this page is a roadmap :railway_track: that will guide us. if you're not sure wh
 
 Once a task or a point is done add :white_check_mark: next to it.
 
+### Due Dates:
+Sprint 1 - Jan 28
+Sprint 2 - Feb 18
+Sprint 3 - March 11
+Sprint 4 - April 1
+Sprint 5 - April 22
+
 # Sprint 1
 
 ###  week 1 (done before Sunday January 15)
