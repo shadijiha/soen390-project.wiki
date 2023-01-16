@@ -36,3 +36,9 @@ DB_PASSWORD= root
 DB_NAME= world
 
 DB_TYPE= mysql
+
+
+# Database Setup
+a database backup will be shared soon. this is the current state of the database
+![image](https://user-images.githubusercontent.com/87375351/212582766-ba08921a-cab4-4c45-84b1-9a2850dcb435.png)
+
