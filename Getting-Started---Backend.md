@@ -1,3 +1,5 @@
+# Initial Steps
+
 1. install [mySQL](https://dev.mysql.com/downloads/file/?id=514518)
 
    if you need help follow this [tutorial](https://www.youtube.com/watch?v=7S_tz1z_5bA)from 9:53 https://www.youtube.com/watch?v=7S_tz1z_5bA
@@ -6,7 +8,7 @@
 
 3. run **npm i -g @nestjs/cli** to install NestJs
 
-4. once you open the repo, navigate to **Backend folder**
+4. once you open the repo, navigate to **Backend folder** (cd backend)
 
 5. run **npm install**, to install all dependencies
 
