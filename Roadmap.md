@@ -26,7 +26,7 @@ Sprint 5 - April 22
    * Clear definition of product vision and mission
    * All stakeholders and their interests
 
-2. Requirements and User Stories Backlog (USB) (Ahed and Marc)
+2. Requirements and User Stories Backlog (USB) (Ahed and Marc) 
    * SMART, completeness, meaningfulness, respect to format/conventions
 
 3. Software Architecture Document (SAD) (Roger and Mubashir and Aleksandr)
@@ -34,7 +34,7 @@ Sprint 5 - April 22
    * Class Diagram, Activity, Use-Case Diagram, Deployment Diagram
 
 
-4. Risk assessment and Risk Management Plan (RMP) (Usama and Shadi)
+4. Risk assessment and Risk Management Plan (RMP) (Usama and Shadi) :white_check_mark:
    * Risks, probabilities, impacts, mitigations
 
 ### week 2.5 (done before Wednesday January 25)
