@@ -26,7 +26,7 @@ Sprint 5 - April 22
    * Clear definition of product vision and mission
    * All stakeholders and their interests
 
-2. Requirements and User Stories Backlog (USB) (Ahed and Marc) 
+2. Requirements and User Stories Backlog (USB) (Ahed and Marc) :white_check_mark:
    * SMART, completeness, meaningfulness, respect to format/conventions
 
 3. Software Architecture Document (SAD) (Roger and Mubashir and Aleksandr)
