@@ -2,7 +2,7 @@
 
 1. install [mySQL](https://dev.mysql.com/downloads/file/?id=514518)
 
-   if you need help follow this [tutorial](https://www.youtube.com/watch?v=7S_tz1z_5bA)from 9:53 https://www.youtube.com/watch?v=7S_tz1z_5bA
+   if you need help follow this [tutorial](https://youtu.be/7S_tz1z_5bA?t=591) which explains how to install MySQL on your local machine for development.
 
 2. clone the repo
 
