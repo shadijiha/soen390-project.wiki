@@ -16,8 +16,8 @@
 
 7. change the values in `nano .env` file to suite your environment _( nano editor is used as example, you can use your preferred editor of choice )_
 
-8. Finally run the backend server **npm start**
-   to view swagger enter http://localhost:8080/api in a web browser
+8. Finally run the backend server by `npm start`
+   to view swagger enter `http://localhost:8080/api` in a web browser
 
 .env.example:
 ```env
