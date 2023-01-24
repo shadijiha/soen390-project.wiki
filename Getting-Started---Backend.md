@@ -6,18 +6,20 @@
 
 2. clone the repo
 
-3. run **npm i -g @nestjs/cli** to install NestJs
+3. run `npm i -g @nestjs/cli` to install NestJs
 
-4. once you open the repo, navigate to **Backend folder** (cd backend)
+4. once you open the repo, navigate to backend folder by `cd backend`
 
-5. run **npm install**, to install all dependencies
+5. run `npm install`, to install all dependencies
 
-6. make a .env file in the root folder
+6. copy `cp .env.example .env` file in the root folder
 
-7. Finally run the backend server **npm start**
+7. change the values in `nano .env` file to suite your environment _( nano editor is used as example, you can use your preferred editor of choice )_
+
+8. Finally run the backend server **npm start**
    to view swagger enter http://localhost:8080/api in a web browser
 
-.env example:
+.env.example:
 ```env
 APP_Name=skillswipe
 APP_VERSION=1.0
