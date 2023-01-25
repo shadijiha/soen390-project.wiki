@@ -22,7 +22,7 @@ Sprint 5 - April 22
 # Sprint 1
 
 ###  week 1 (done before Sunday January 15)
-1. Product vision statement (Uzair)
+1. Product vision statement (Uzair) :white_check_mark:
    * Clear definition of product vision and mission
    * All stakeholders and their interests
 
