@@ -45,15 +45,16 @@ Sprint 5 - April 22
    * Achieve at least 80% of code coverage
 
 ### week 3(Done before Saturday Janury 28)
-7. Short sprint #1 retrospective
+7. Short sprint #1 retrospective (Ahed)
    * What went well, what could have gone better and should change
  
-8. Release Plan (Sprint #2 planning)
+8. Release Plan (Sprint #2 planning) (Marc & Aleksandr & Shadi)
    * Breakdown in sub-user stories, estimation of user stories (USP)
    * Planning for future deployment in the Cloud/on devices
 
-9. UI prototypes for Sprint #2 user stories
+9. UI prototypes for Sprint #2 user stories (2 points) (Usama & Samdarshi)
    * Variety of prototypes, usability of the UI, user story coverage
 
-10. Testing Plan for Sprint #2
-   * Variety of prototypes, usability of the UI, user story coverage
+10.Testing Plan for Sprint #2 (1 point) (Uzair & Mubashir)
+   * Testing tool, approach, metrics and coverage, acceptance tests
+
