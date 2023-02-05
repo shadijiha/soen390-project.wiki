@@ -29,7 +29,7 @@ Sprint 5 - April 22
 2. Requirements and User Stories Backlog (USB) (Ahed and Marc) :white_check_mark:
    * SMART, completeness, meaningfulness, respect to format/conventions
 
-3. Software Architecture Document (SAD) (Roger and Mubashir and Aleksandr)
+3. Software Architecture Document (SAD) (Roger and Mubashir and Aleksandr) :white_check_mark:
    * Completeness of Domain Model, Component Diagram (at least)
    * Class Diagram, Activity, Use-Case Diagram, Deployment Diagram
 
@@ -38,23 +38,25 @@ Sprint 5 - April 22
    * Risks, probabilities, impacts, mitigations
 
 ### week 2.5 (done before Wednesday January 25)
-5. Running prototype (Login, sign up, user profile)
+5. Running prototype (Login, sign up, user profile) :white_check_mark:
    * Live presentation/Demo to the Product Owner
 
-6. Testing
+6. Testing :white_check_mark:
    * Achieve at least 80% of code coverage
 
 ### week 3(Done before Saturday Janury 28)
-7. Short sprint #1 retrospective (Ahed)
+7. Short sprint #1 retrospective (Ahed) :white_check_mark:
    * What went well, what could have gone better and should change
  
-8. Release Plan (Sprint #2 planning) (Marc & Aleksandr & Shadi)
+8. Release Plan (Sprint #2 planning) (Marc & Aleksandr & Shadi) :white_check_mark:
    * Breakdown in sub-user stories, estimation of user stories (USP)
    * Planning for future deployment in the Cloud/on devices
 
-9. UI prototypes for Sprint #2 user stories (2 points) (Usama & Samdarshi)
+9. UI prototypes for Sprint #2 user stories (2 points) (Usama & Samdarshi) :white_check_mark:
    * Variety of prototypes, usability of the UI, user story coverage
 
-10.Testing Plan for Sprint #2 (1 point) (Uzair & Mubashir)
+10.Testing Plan for Sprint #2 (1 point) (Uzair & Mubashir) :white_check_mark:
    * Testing tool, approach, metrics and coverage, acceptance tests
 
+
+# Sprint 2
