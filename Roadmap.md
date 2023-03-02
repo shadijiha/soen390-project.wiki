@@ -59,4 +59,30 @@ Sprint 5 - April 22
    * Testing tool, approach, metrics and coverage, acceptance tests
 
 
-# Sprint 2
+# Sprint 3
+
+### Messaging 
+front-end
+
+back-end
+
+### Notifications
+front-end
+
+back-end
+
+
+### Job Listings
+front-end
+
+back-end :white_check_mark:
+
+### Job Listing Configuration
+front-end
+
+back-end
+
+### Job Preferences
+front-end
+
+back-end
