@@ -80,7 +80,7 @@ back-end :white_check_mark:
 ### Job Listing Configuration
 front-end
 
-back-end
+back-end :white_check_mark:
 
 ### Job Preferences
 front-end
