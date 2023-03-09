@@ -62,9 +62,9 @@ Sprint 5 - April 22
 # Sprint 3
 
 ### Messaging 
-front-end
+front-end :white_check_mark:
 
-back-end
+back-end :white_check_mark:
 
 ### Notifications
 front-end
