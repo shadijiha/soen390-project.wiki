@@ -73,7 +73,7 @@ back-end
 
 
 ### Job Listings
-front-end
+front-end :white_check_mark:
 
 back-end :white_check_mark:
 
